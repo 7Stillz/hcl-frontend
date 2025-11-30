@@ -10,6 +10,7 @@ import HcLayout from './layouts/HcLayout.jsx';
 import ExamenFisicoMenu from './pages/hc/ExamenFisico/ExamenFisicoMenu.jsx';
 import ExamenGeneral from './pages/hc/ExamenFisico/ExamenGeneral.jsx';
 import ExamenRegional from './pages/hc/ExamenFisico/ExamenRegional.jsx';
+import ExamenBoca from './pages/hc/ExamenFisico/ExamenBoca.jsx';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 
 function App() {
@@ -47,6 +48,10 @@ function App() {
             <Route
               path="/historia/:id/examen-fisico/regional"
               element={<ExamenRegional />}
+            />
+            <Route
+              path="/historia/:id/examen-fisico/boca"
+              element={<ExamenBoca />}
             />
           </Route>
         </Route>
