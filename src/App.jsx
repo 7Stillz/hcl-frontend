@@ -11,6 +11,10 @@ import ExamenFisicoMenu from './pages/hc/ExamenFisico/ExamenFisicoMenu.jsx';
 import ExamenGeneral from './pages/hc/ExamenFisico/ExamenGeneral.jsx';
 import ExamenRegional from './pages/hc/ExamenFisico/ExamenRegional.jsx';
 import ExamenBoca from './pages/hc/ExamenFisico/ExamenBoca.jsx';
+import ExamenHigiene from './pages/hc/ExamenFisico/ExamenHigiene.jsx';
+import DiagnosticoPresuntivo from './pages/hc/Diagnostico/DiagnosticoPresuntivo.jsx';
+import DerivacionClinicas from './pages/hc/Diagnostico/DerivacionClinicas.jsx';
+import RespuestaClinicas from './pages/hc/Diagnostico/RespuestaClinicas.jsx';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 
 function App() {
@@ -52,6 +56,22 @@ function App() {
             <Route
               path="/historia/:id/examen-fisico/boca"
               element={<ExamenBoca />}
+            />
+            <Route
+              path="/historia/:id/examen-fisico/higiene"
+              element={<ExamenHigiene />}
+            />
+            <Route
+              path="/historia/:id/diagnostico-presuntivo"
+              element={<DiagnosticoPresuntivo />}
+            />
+            <Route
+              path="/historia/:id/derivacion-clinicas"
+              element={<DerivacionClinicas />}
+            />
+            <Route
+              path="/historia/:id/diagnostico-clinicas"
+              element={<RespuestaClinicas />}
             />
           </Route>
         </Route>

@@ -6,6 +6,8 @@ import {
   updateRegionalExam,
   fetchExamBoca,
   updateExamBoca,
+  fetchHigieneOral,
+  updateHigieneOral,
 } from '@services/fetchExamenFisico';
 
 export function useGeneralExam(historyId) {
@@ -66,6 +68,27 @@ export function useMutateExamBoca() {
     onSuccess: (_, vars) => {
       queryClient.invalidateQueries({
         queryKey: ['examen-boca', vars.idHistory],
+      });
+    },
+  });
+}
+
+export function useHigieneOral(historyId) {
+  return useQuery({
+    queryKey: ['higiene-oral', historyId],
+    queryFn: () => fetchHigieneOral(historyId),
+    enabled: !!historyId,
+    refetchOnWindowFocus: false,
+  });
+}
+
+export function useMutateHigieneOral() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: updateHigieneOral,
+    onSuccess: (_, vars) => {
+      queryClient.invalidateQueries({
+        queryKey: ['higiene-oral', vars.idHistory],
       });
     },
   });

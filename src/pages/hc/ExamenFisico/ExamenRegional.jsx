@@ -5,50 +5,8 @@ import { useForm } from '@stores/useForm';
 import Button from '@ui/Button';
 import TextInput from '@ui/TextInput';
 import FormField from '@ui/FormField/FormField';
-
-// Componentes auxiliares para limpieza
-const SectionTitle = ({ title }) => (
-  <h3 className="text-[var(--color-primary)] font-bold text-lg border-b-2 border-gray-300 mb-4 mt-6 pb-1 uppercase">
-    {title}
-  </h3>
-);
-
-const RadioGroup = ({
-  label,
-  name,
-  options,
-  value,
-  onChange,
-  disabled,
-  row = true,
-}) => (
-  <div className="mb-4">
-    <label className="block font-bold text-[var(--color-text)] mb-2 text-sm">
-      {label}
-    </label>
-    <div
-      className={`flex ${row ? 'flex-row flex-wrap gap-6' : 'flex-col gap-2'}`}
-    >
-      {options.map((opt) => (
-        <label
-          key={opt}
-          className={`flex items-center gap-2 cursor-pointer ${disabled ? 'opacity-60' : ''}`}
-        >
-          <input
-            type="radio"
-            name={name}
-            value={opt}
-            checked={value === opt}
-            onChange={(e) => onChange(e.target.value)}
-            disabled={disabled}
-            className="accent-[var(--color-primary)] w-5 h-5"
-          />
-          <span className="text-gray-700">{opt}</span>
-        </label>
-      ))}
-    </div>
-  </div>
-);
+import RadioGroup from '@ui/RadioGroup';
+import SectionTitle from '@ui/SectionTitle';
 
 // Componente especial para la fila de movimientos ATM
 const AtmMovementRow = ({ label, prefix, data, onChange, disabled }) => (

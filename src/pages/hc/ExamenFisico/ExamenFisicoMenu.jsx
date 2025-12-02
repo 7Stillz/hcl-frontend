@@ -8,7 +8,7 @@ export default function ExamenFisicoMenu() {
     { title: 'Examen general', path: 'general' },
     { title: 'Examen regional', path: 'regional' },
     { title: 'Examen clínico de la boca', path: 'boca' },
-    { title: 'Higiene bucal', path: 'higiene' }, // A futuro
+    { title: 'Higiene bucal', path: 'higiene' },
     // El odontograma suele ser un módulo aparte, pero podemos ponerlo aquí si deseas
   ];
 
